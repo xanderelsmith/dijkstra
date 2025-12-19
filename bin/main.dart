@@ -4,7 +4,7 @@ import 'adjacencylist.dart';
 
 void main() {
   final graph = AdjacencyList<String>();
-
+  //Create the vertex
   final a = graph.createVertex('A');
   final b = graph.createVertex('B');
   final c = graph.createVertex('C');
@@ -12,8 +12,8 @@ void main() {
   final e = graph.createVertex('E');
   final f = graph.createVertex('F');
   final g = graph.createVertex('G');
-  final h = graph.createVertex('H');
-
+  final h = graph.createVertex("H");
+  //Define all Connections
   graph.addEdge(a, b, weight: 8, edgeType: EdgeType.directed);
   graph.addEdge(a, f, weight: 9, edgeType: EdgeType.directed);
   graph.addEdge(a, g, weight: 1, edgeType: EdgeType.directed);
