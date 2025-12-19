@@ -1,2 +1,3 @@
-A sample command-line application providing basic argument parsing with an entrypoint in `bin/`.
+
 # dijkstra
+A sample command-line application implementing dijkstra in dart
